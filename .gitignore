@@ -1,0 +1,8 @@
+# Archivos temporales de Excel
+~$*.xlsx
+
+# Datos de entrada (archivo Excel grande)
+*.xlsx
+
+# Archivos de salida generados
+salida/
